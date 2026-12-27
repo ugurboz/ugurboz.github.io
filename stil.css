@@ -1,0 +1,7 @@
+:root{color-scheme:light dark}
+body{margin:0;font:17px/1.6 system-ui,sans-serif;background:light-dark(#fff,#16181d);color:light-dark(#1c1e24,#eceef2)}
+main{max-width:640px;margin:0 auto;padding:48px 20px}
+h1{font-size:32px;line-height:1.2;margin:0 0 16px}
+h2{font-size:20px;margin:32px 0 8px}
+p,ul{margin:0 0 12px}
+a{color:light-dark(#8f1d2c,#ff9ba8)}
